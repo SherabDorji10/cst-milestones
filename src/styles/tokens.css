@@ -1,0 +1,35 @@
+:root {
+  /* Color tokens */
+  --cst-navy-950: #040a14;
+  --cst-navy-900: #0a1628;
+  --cst-navy-800: #0d2137;
+  --cst-navy-700: #132d4a;
+  --cst-gold-400: #d4af37;
+  --cst-gold-500: #c9a227;
+  --cst-ivory: #f8f6f1;
+  --cst-white: #ffffff;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Outfit', system-ui, sans-serif;
+
+  /* Spacing rhythm */
+  --section-padding: clamp(1.5rem, 5vw, 4rem);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: 12px;
+
+  /* Transitions */
+  --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-premium: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index layers — reserved for future AR/3D integration */
+  --z-background: 0;
+  --z-atmosphere: 10;
+  --z-content: 20;
+  --z-overlay: 30;
+  --z-ui: 40;
+  --z-ar-canvas: 50;
+}

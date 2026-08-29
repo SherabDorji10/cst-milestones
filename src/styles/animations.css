@@ -1,0 +1,91 @@
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-exit {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+.page-enter {
+  animation: page-enter 0.6s var(--transition-premium) forwards;
+}
+
+.page-exit {
+  animation: page-exit 0.4s var(--transition-smooth) forwards;
+}
+
+/* Year transition animations */
+@keyframes year-enter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes year-exit-forward {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+
+@keyframes year-exit-backward {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+.year-display-enter,
+.year-label-enter,
+.year-card-enter {
+  animation: year-enter 0.55s var(--transition-premium) forwards;
+}
+
+.year-display-exit-forward,
+.year-label-exit-forward,
+.year-card-exit-forward {
+  animation: year-exit-forward 0.35s var(--transition-smooth) forwards;
+}
+
+.year-display-exit-backward,
+.year-label-exit-backward,
+.year-card-exit-backward {
+  animation: year-exit-backward 0.35s var(--transition-smooth) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
